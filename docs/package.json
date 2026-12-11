@@ -32,15 +32,26 @@
     "typescript": "^6.0.3"
   },
   "resolutions": {
+    "cross-spawn@npm:^7.0.3": "npm:7.1.0",
+    "http-proxy-middleware@npm:^2.0.9": "npm:2.0.12",
     "js-yaml@npm:^3.13.1": "npm:4.3.2",
     "js-yaml@npm:^4.1.0": "npm:4.3.2",
     "qs@npm:~6.15.1": "npm:6.16.1",
     "qs@npm:~6.16.0": "npm:6.16.1",
     "serialize-javascript@npm:^6.0.0": "npm:7.1.3",
     "serialize-javascript@npm:^6.0.1": "npm:7.1.3",
+    "tar@npm:^7.5.4": "npm:8.0.0",
+    "terser@npm:^5.10.0": "npm:5.51.3",
+    "terser@npm:^5.15.1": "npm:5.51.3",
+    "terser@npm:^5.31.1": "npm:5.51.3",
     "tinypool@npm:^1.0.2": "npm:2.1.2",
-    "webpackbar@npm:^6.0.1": "npm:7.0.0",
     "uuid@npm:^8.3.2": "npm:14.0.0",
+    "webpack-dev-middleware@npm:^7.4.2": "npm:7.4.6",
+    "webpackbar@npm:^6.0.1": "npm:7.0.0",
+    "websocket-driver@npm:>=0.5.1": "npm:0.8.2",
+    "websocket-driver@npm:^0.7.4": "npm:0.8.2",
+    "ws@npm:^7.3.1": "npm:7.5.14",
+    "ws@npm:^8.18.0": "npm:8.23.0",
     "gray-matter@npm:^4.0.3": "patch:gray-matter@npm%3A4.0.3#~/.yarn/patches/gray-matter-npm-4.0.3-852ae4f34c.patch"
   },
   "browserslist": {
